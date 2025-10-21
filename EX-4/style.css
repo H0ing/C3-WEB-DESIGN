@@ -1,0 +1,60 @@
+
+
+/* background and alignment */
+body {
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+}
+
+/* Profile card container */
+.profile-card {
+  background-color: #fff;
+  width: 320px;
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Box shadow for lifted look */
+  border: 1px solid #e0e0e0;
+}
+
+/* Profile image styling */
+.profile-pic {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+/* Bio text */
+.bio {
+  color: #555;
+  font-size: 14px;
+  margin: 10px 0 20px;
+  padding: 0 10px;
+}
+
+/* Button styling */
+.contact-btn {
+  background-color: #5e9cff;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(94, 156, 255, 0.4);
+}
+
+/* Hover effect */
+.contact-btn:hover {
+  background-color: #357ae8;
+  transform: scale(1.08);
+  box-shadow: 0 6px 12px rgba(53, 122, 232, 0.5);
+}

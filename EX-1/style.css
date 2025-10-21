@@ -1,0 +1,27 @@
+body {
+    background: grey;
+    font-family: sans-serif;
+}
+
+div {
+    background-color: white;
+    margin: 20px 100px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+div p {
+    margin-top: 0;
+}
+
+button {
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 8px;
+}
+
+button:hover {
+    cursor: pointer;
+}
+

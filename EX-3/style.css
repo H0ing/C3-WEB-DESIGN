@@ -1,0 +1,19 @@
+/* TODO */
+
+button {
+  width: 250px;
+  height: 80px;
+  margin: 20px;
+  font-size: 24px;
+  font-weight: 600;
+  color: white;
+  background-color: rgb(245, 158, 211);
+  border: 6px solid rgb(199, 75, 151);
+  border-radius: 32px;
+}
+
+button:hover {
+  background-color: rgb(121, 25, 85);
+  border-color: rgb(74, 8, 49);
+  cursor: pointer;
+}
